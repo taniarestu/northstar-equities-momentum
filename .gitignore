@@ -1,0 +1,7 @@
+# Runtime state, logs and kill-switch live outside the repo
+# (default ~/.private/), but ignore them here too just in case.
+*.log
+*state*.json
+*.kill
+__pycache__/
+*.pyc
